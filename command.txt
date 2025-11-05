@@ -1,0 +1,4 @@
+1. pip install paho-mqtt PyQt5 pyqtgraph numpy
+
+
+2. python IoT_Dashboard.py
