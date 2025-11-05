@@ -1,0 +1,21 @@
+# Arduino IDE
+*.hex
+*.elf
+*.bin
+build/
+*.o
+*.d
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+*.code-workspace
+
+# Temporary files
+*~
+*.tmp
+*.bak
+*.swp
